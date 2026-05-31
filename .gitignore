@@ -1,0 +1,8 @@
+backend/.env
+backend/faiss_index/
+backend/uploads/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.env

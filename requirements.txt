@@ -1,0 +1,14 @@
+langchain
+langchain-classic>=1.0.7
+langchain-groq
+langchain-community
+faiss-cpu
+pypdf
+streamlit
+fastapi
+uvicorn
+python-multipart
+duckduckgo-search
+sentence-transformers
+langchain-huggingface
+python-dotenv
